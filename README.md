@@ -46,6 +46,21 @@ I need to highlight these ==very important words==.
 
 > :bulb: **Tip:** Remember to appreciate the little things in life.
 
+> [!CAUTION]
+> Text
+
+> [!IMPORTANT]
+> Text
+
+> [!WARNING]
+>  Text
+
+> [!MEMO]
+>  Text
+
+> [!BULB]
+>  Text
+
 Copyright &copy;
 Registered &reg;
 Trademark &trade;
