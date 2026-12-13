@@ -55,11 +55,7 @@ I need to highlight these ==very important words==.
 > [!WARNING]
 >  Text
 
-> [!MEMO]
->  Text
 
-> [!BULB]
->  Text
 
 Copyright &copy;
 Registered &reg;
